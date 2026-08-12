@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consulta CNPJ</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">ACBrLib + DRF + SQLite</p>
+            <h1>Consulta CNPJ</h1>
+          </div>
+          <span id="status" class="status">Verificando API</span>
+        </header>
+
+        <form id="form" class="search-panel">
+          <label for="cnpj">CNPJ</label>
+          <div class="search-row">
+            <input id="cnpj" name="cnpj" placeholder="00.000.000/0000-00" autocomplete="off" />
+            <button type="submit">Consultar</button>
+          </div>
+          <p id="message" class="message"></p>
+        </form>
+
+        <section id="result" class="result hidden">
+          <div>
+            <span class="caption">Razao social</span>
+            <strong id="razaoSocial"></strong>
+          </div>
+          <div>
+            <span class="caption">Nome fantasia</span>
+            <strong id="nomeFantasia"></strong>
+          </div>
+          <div>
+            <span class="caption">Situacao</span>
+            <strong id="situacao"></strong>
+          </div>
+        </section>
+
+        <section class="history-section">
+          <div class="section-title">
+            <h2>Historico</h2>
+            <button id="refresh" class="secondary" type="button">Atualizar</button>
+          </div>
+          <div id="history" class="history-list"></div>
+        </section>
+      </section>
+    </main>
+    <script src="renderer.js"></script>
+  </body>
+</html>
